@@ -1,0 +1,23 @@
+{
+    "total_students": 5,
+    "overall_average": 82.93,
+    "subject_averages": {
+        "math": 80.6,
+        "statistics": 81.8,
+        "programming": 86.4
+    },
+    "highest_average_student": {
+        "name": "Natalie",
+        "average": 90.33
+    },
+    "lowest_average_student": {
+        "name": "Hazel",
+        "average": 69.33
+    },
+    "students_above_overall_average": [
+        "Aaron",
+        "Sam",
+        "Natalie",
+        "Iris"
+    ]
+}
